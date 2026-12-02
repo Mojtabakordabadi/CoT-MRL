@@ -45,7 +45,7 @@ python train.py \
     --epochs 1 \
     --seed 2025 \
     --bs 1 \
-    --gc 16 \
+    --gc 8 \
     --max_len 300 \
     --output ./outputs
 ```
