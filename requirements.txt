@@ -1,0 +1,16 @@
+auto_gptq==0.7.1
+numpy==1.26.4
+torch==2.5.1+cu121
+transformers==4.49.0
+datasets==4.8.5
+accelerate==1.4.0
+trl==0.14.0
+huggingface-hub==0.36.0
+safetensors==0.5.2
+sentence-transformers==3.4.1
+faiss-gpu==1.7.2
+vllm==0.7.2
+tensorboard==2.20.0
+regex==2024.11.6
+# Evaluation
+lighteval==0.13.0
